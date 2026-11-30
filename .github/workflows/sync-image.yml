@@ -2,6 +2,7 @@ name: Target Sync Image
 run-name: Target Sync ${{ github.event.issue.title }} by @${{ github.actor }}
 
 on:
+  workflow_dispatch:
   issues:
     types:
       - opened
